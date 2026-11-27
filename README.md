@@ -25,7 +25,7 @@ This project is ideal for **Resume Portfolios**, **Placement Preparation**, **In
 
 * **Frontend UI**: [Streamlit](https://streamlit.io/) (v1.45.1)
 * **LLM Orchestration**: [LangChain](https://www.langchain.com/) (v0.3.25)
-* **LLM Engine**: [Groq API](https://groq.com/) with **Llama 3 8B (`llama3-8b-8192`)**
+* **LLM Engine**: [Groq API](https://groq.com/) with **Llama 3.3 70B (`llama-3.3-70b-versatile`)**
 * **Embedding Model**: [sentence-transformers/all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) (v4.1.0)
 * **Vector Store**: [ChromaDB](https://www.trychroma.com/) (v1.0.10)
 * **File Parsers**: `pypdf` (v5.5.0) and `python-docx` (v1.1.2)
